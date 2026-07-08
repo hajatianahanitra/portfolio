@@ -1,0 +1,3 @@
+# Ce fichier complète les .gitignore de backend/ et frontend/
+.DS_Store
+*.log

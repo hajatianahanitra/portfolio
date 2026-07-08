@@ -1,0 +1,29 @@
+<header class="navbar">
+  <div class="container navbar-inner">
+    <span class="logo">Mon Portfolio</span>
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#projects">Projets</a>
+      <a href="#skills">Compétences</a>
+      <a href="#experience">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <app-hero></app-hero>
+  <app-about></app-about>
+  <app-projects></app-projects>
+  <app-skills></app-skills>
+  <app-experience></app-experience>
+  <app-contact></app-contact>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; {{ currentYear }} — Fait avec Java (Spring Boot) &amp; Angular</p>
+  </div>
+</footer>
+
+<router-outlet></router-outlet>

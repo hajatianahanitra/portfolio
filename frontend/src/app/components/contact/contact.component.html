@@ -1,0 +1,39 @@
+<section class="section" id="contact">
+  <div class="container">
+    <h2 class="section-title">Me Contacter</h2>
+    <p class="section-subtitle">Une question, une opportunité ? Écris-moi.</p>
+
+    <form class="contact-form" [formGroup]="form" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="name">Nom</label>
+        <input id="name" type="text" formControlName="name" placeholder="Ton nom" />
+        <span class="field-error" *ngIf="f['name'].touched && f['name'].invalid">
+          Le nom est requis.
+        </span>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" type="email" formControlName="email" placeholder="ton@email.com" />
+        <span class="field-error" *ngIf="f['email'].touched && f['email'].invalid">
+          Un email valide est requis.
+        </span>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" formControlName="message" placeholder="Ton message..."></textarea>
+        <span class="field-error" *ngIf="f['message'].touched && f['message'].invalid">
+          Le message est requis.
+        </span>
+      </div>
+
+      <button type="submit" class="btn btn-primary" [disabled]="submitting">
+        {{ submitting ? 'Envoi en cours...' : 'Envoyer le message' }}
+      </button>
+
+      <p class="form-success" *ngIf="successMessage">{{ successMessage }}</p>
+      <p class="form-error" *ngIf="errorMessage">{{ errorMessage }}</p>
+    </form>
+  </div>
+</section>

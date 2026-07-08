@@ -1,0 +1,25 @@
+<section class="section" id="experience" style="background: var(--color-bg-soft);">
+  <div class="container">
+    <h2 class="section-title">Mon Parcours</h2>
+    <p class="section-subtitle">Expériences professionnelles</p>
+
+    <div *ngIf="loading" class="state-msg">Chargement...</div>
+    <div *ngIf="error" class="state-msg">Impossible de charger le parcours.</div>
+
+    <div class="timeline" *ngIf="!loading && !error">
+      <div class="timeline-item" *ngFor="let exp of experiences">
+        <div class="timeline-dot"></div>
+        <div class="card timeline-card">
+          <h3>{{ exp.position }}</h3>
+          <p class="timeline-company">{{ exp.company }} <span *ngIf="exp.location">· {{ exp.location }}</span></p>
+          <p class="timeline-dates">
+            {{ exp.startDate | date:'MMM yyyy' }} —
+            <span *ngIf="exp.current">Aujourd'hui</span>
+            <span *ngIf="!exp.current">{{ exp.endDate | date:'MMM yyyy' }}</span>
+          </p>
+          <p>{{ exp.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

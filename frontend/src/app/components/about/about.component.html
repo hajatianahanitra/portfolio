@@ -1,0 +1,30 @@
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="section-title">À propos de moi</h2>
+    <p class="section-subtitle">Développeur backend passionné, orienté qualité et performance</p>
+
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          Ingénieur logiciel spécialisé en Java / Spring, avec plus de 7 ans d'expérience.
+          Je conçois et maintiens des applications métiers robustes, avec une expertise
+          particulière en authentification et sécurité (SSO, SAML, Keycloak, ADFS), ainsi
+          qu'en déploiement et gestion d'applications sur serveurs Linux/Tomcat.
+        </p>
+        <p>
+          J'ai travaillé sur des projets critiques mêlant développement backend (Java, Spring,
+          Hibernate, PL/SQL), intégration de services (REST, SOAP) et sécurisation des flux
+          d'authentification. Aujourd'hui, je monte en compétence sur Angular pour élargir
+          mon champ d'action côté frontend.
+        </p>
+      </div>
+
+      <div class="about-highlights">
+        <div class="card highlight-card" *ngFor="let h of highlights">
+          <div class="highlight-value">{{ h.value }}</div>
+          <div class="highlight-label">{{ h.label }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
